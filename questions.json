@@ -1,0 +1,893 @@
+[
+  {
+    "title": "Ramp Race",
+    "questions": [
+      {
+        "prompt": "Which is a testable research question?",
+        "answer": "How does ramp height affect the distance a toy car travels?",
+        "options": [
+          "How does ramp height affect the distance a toy car travels?",
+          "Are toy cars fun?",
+          "What is the nicest colour for a toy car?"
+        ],
+        "why": "A testable question connects something you change to something you can measure."
+      },
+      {
+        "prompt": "You change the height of a ramp and measure how far a toy car travels. What is the independent variable?",
+        "answer": "The height of the ramp",
+        "options": [
+          "The height of the ramp",
+          "The distance the car travels",
+          "The toy car used"
+        ],
+        "why": "The independent variable is what you deliberately change."
+      },
+      {
+        "prompt": "In the ramp test, what is the dependent variable?",
+        "answer": "The distance the car travels",
+        "options": [
+          "The distance the car travels",
+          "The height of the ramp",
+          "The type of car"
+        ],
+        "why": "The dependent variable is what you measure."
+      },
+      {
+        "prompt": "Which should stay the same when testing different ramp heights?",
+        "answer": "The toy car used",
+        "options": [
+          "The toy car used",
+          "The ramp height",
+          "The distance travelled"
+        ],
+        "why": "Using the same car helps make the test fair."
+      },
+      {
+        "prompt": "Why should you repeat each ramp test?",
+        "answer": "To see if the results are consistent",
+        "options": [
+          "To see if the results are consistent",
+          "To make every result identical",
+          "To change all the variables at once"
+        ],
+        "why": "Repeats help you spot unusual results and make a better comparison."
+      }
+    ]
+  },
+  {
+    "title": "Melting Mystery",
+    "questions": [
+      {
+        "prompt": "Which research question could you test with a thermometer and a timer?",
+        "answer": "How does water temperature affect the time an ice cube takes to melt?",
+        "options": [
+          "How does water temperature affect the time an ice cube takes to melt?",
+          "Does ice look happier in warm water?",
+          "Which ice cube is prettiest?"
+        ],
+        "why": "You can change water temperature and time how long the ice takes to melt."
+      },
+      {
+        "prompt": "In this ice test, what do you change on purpose?",
+        "answer": "The water temperature",
+        "options": [
+          "The water temperature",
+          "The time for the ice to melt",
+          "The size of the ice cubes"
+        ],
+        "why": "Temperature is the independent variable in this question."
+      },
+      {
+        "prompt": "In this ice test, what do you measure?",
+        "answer": "The time for the ice to melt",
+        "options": [
+          "The time for the ice to melt",
+          "The colour of the cup",
+          "The label on the thermometer"
+        ],
+        "why": "Melting time is the dependent variable."
+      },
+      {
+        "prompt": "Which is a good controlled variable for the ice test?",
+        "answer": "The starting size of each ice cube",
+        "options": [
+          "The starting size of each ice cube",
+          "The starting water temperature",
+          "The time it takes to melt"
+        ],
+        "why": "Use the same size ice cubes so size does not affect the comparison."
+      },
+      {
+        "prompt": "Which gives the fairest comparison of warm water and cool water?",
+        "answer": "Same-sized ice cubes and equal volumes of water",
+        "options": [
+          "Same-sized ice cubes and equal volumes of water",
+          "A bigger cube in warm water and a smaller one in cool water",
+          "A handful of ice in warm water and one cube in cool water"
+        ],
+        "why": "Keep the ice size and water volume the same so you can test temperature."
+      }
+    ]
+  },
+  {
+    "title": "Paper Drop",
+    "questions": [
+      {
+        "prompt": "Which is the clearest research question?",
+        "answer": "How does paper parachute size affect the time it takes to fall 2 metres?",
+        "options": [
+          "How does paper parachute size affect the time it takes to fall 2 metres?",
+          "Which paper parachute is the best?",
+          "Why do I like paper parachutes?"
+        ],
+        "why": "The clear question states the change and the measurement."
+      },
+      {
+        "prompt": "What is the independent variable in the parachute test?",
+        "answer": "The size of the parachute",
+        "options": [
+          "The size of the parachute",
+          "The time it takes to fall",
+          "The height it falls from"
+        ],
+        "why": "Parachute size is deliberately changed."
+      },
+      {
+        "prompt": "What is the dependent variable in the parachute test?",
+        "answer": "The time it takes to fall",
+        "options": [
+          "The time it takes to fall",
+          "The size of the parachute",
+          "The material of the parachute"
+        ],
+        "why": "Falling time is the outcome you measure."
+      },
+      {
+        "prompt": "Which should be kept the same?",
+        "answer": "The drop height",
+        "options": [
+          "The drop height",
+          "The parachute size",
+          "The time recorded"
+        ],
+        "why": "The parachutes should all fall the same distance."
+      },
+      {
+        "prompt": "One result is very different from the repeats. What could you do first?",
+        "answer": "Repeat the test and check how it was done.",
+        "options": [
+          "Repeat the test and check how it was done.",
+          "Change the result so it matches the others.",
+          "Erase every result."
+        ],
+        "why": "Check for an error and collect more evidence before deciding what to do."
+      }
+    ]
+  },
+  {
+    "title": "Fair Test Finale",
+    "questions": [
+      {
+        "prompt": "You investigate how the number of magnets affects the number of paper clips lifted. What do you change?",
+        "answer": "The number of magnets",
+        "options": [
+          "The number of magnets",
+          "The number of clips lifted",
+          "The type of paper clip"
+        ],
+        "why": "The number of magnets is your independent variable."
+      },
+      {
+        "prompt": "In this magnet test, what do you measure?",
+        "answer": "The number of paper clips lifted",
+        "options": [
+          "The number of paper clips lifted",
+          "The number of magnets",
+          "The colour of the magnets"
+        ],
+        "why": "The clip count is the dependent variable."
+      },
+      {
+        "prompt": "What should stay the same during the magnet test?",
+        "answer": "The type of paper clip",
+        "options": [
+          "The type of paper clip",
+          "The number of magnets",
+          "The number of clips lifted"
+        ],
+        "why": "Different types of paper clip may behave differently."
+      },
+      {
+        "prompt": "In a fair test, a controlled variable is something you…",
+        "answer": "keep the same.",
+        "options": [
+          "keep the same.",
+          "measure as the result.",
+          "change on purpose."
+        ],
+        "why": "Keeping other factors the same helps you see the effect of the variable you changed."
+      },
+      {
+        "prompt": "Which research question includes both the change and what to measure?",
+        "answer": "How does the number of magnets affect the number of paper clips lifted?",
+        "options": [
+          "How does the number of magnets affect the number of paper clips lifted?",
+          "Are magnets good?",
+          "Where do magnets come from?"
+        ],
+        "why": "A testable research question links the independent and dependent variables."
+      }
+    ]
+  },
+  {
+    "title": "Equipment Hunt",
+    "questions": [
+      {
+        "prompt": "Which piece of equipment is shown?",
+        "answer": "Measuring cylinder",
+        "options": [
+          "Measuring cylinder",
+          "Beaker",
+          "Test tube"
+        ],
+        "why": "A measuring cylinder is tall and has scale marks for measuring liquid volume.",
+        "picture": "cylinder"
+      },
+      {
+        "prompt": "Which piece of equipment is shown?",
+        "answer": "Beaker",
+        "options": [
+          "Beaker",
+          "Funnel",
+          "Measuring cylinder"
+        ],
+        "why": "A beaker has a wide opening and a pouring lip. It can hold or mix liquids.",
+        "picture": "beaker"
+      },
+      {
+        "prompt": "Which piece of equipment is shown?",
+        "answer": "Test tube",
+        "options": [
+          "Test tube",
+          "Funnel",
+          "Balance"
+        ],
+        "why": "A test tube is narrow with a rounded bottom.",
+        "picture": "testtube"
+      },
+      {
+        "prompt": "Which tool measures the mass of a solid?",
+        "answer": "Balance",
+        "options": [
+          "Balance",
+          "Thermometer",
+          "Stopwatch"
+        ],
+        "why": "A balance measures mass, often in grams."
+      },
+      {
+        "prompt": "Which piece of equipment measures the temperature of water?",
+        "answer": "Thermometer",
+        "options": [
+          "Thermometer",
+          "Measuring cylinder",
+          "Test tube"
+        ],
+        "why": "A thermometer measures temperature, often in degrees Celsius."
+      }
+    ]
+  },
+  {
+    "title": "Lab Tool Match",
+    "questions": [
+      {
+        "prompt": "Which tool is best for measuring 25 mL of water?",
+        "answer": "Measuring cylinder",
+        "options": [
+          "Measuring cylinder",
+          "Watch glass",
+          "Test tube"
+        ],
+        "why": "A measuring cylinder has a volume scale marked in millilitres."
+      },
+      {
+        "prompt": "Which tool is best for measuring how long ice takes to melt?",
+        "answer": "Stopwatch",
+        "options": [
+          "Stopwatch",
+          "Balance",
+          "Ruler"
+        ],
+        "why": "A stopwatch measures elapsed time."
+      },
+      {
+        "prompt": "Which piece of equipment is shown?",
+        "answer": "Funnel",
+        "options": [
+          "Funnel",
+          "Beaker",
+          "Test tube"
+        ],
+        "why": "A funnel has a wide opening and a narrow stem.",
+        "picture": "funnel"
+      },
+      {
+        "prompt": "Which equipment protects your eyes from splashes?",
+        "answer": "Safety goggles",
+        "options": [
+          "Safety goggles",
+          "Heatproof mat",
+          "Test-tube rack"
+        ],
+        "why": "Safety goggles protect the eyes."
+      },
+      {
+        "prompt": "Which equipment holds several test tubes upright?",
+        "answer": "Test-tube rack",
+        "options": [
+          "Test-tube rack",
+          "Tripod",
+          "Measuring cylinder"
+        ],
+        "why": "A test-tube rack keeps test tubes upright."
+      }
+    ]
+  },
+  {
+    "title": "Flame Gallery",
+    "questions": [
+      {
+        "prompt": "Which colour is the visible Bunsen safety flame?",
+        "answer": "Yellow-orange",
+        "options": [
+          "Yellow-orange",
+          "Blue",
+          "Green"
+        ],
+        "why": "The yellow-orange flame is easier to see.",
+        "picture": "orange"
+      },
+      {
+        "prompt": "Which flame is usually used for heating in school science?",
+        "answer": "Blue flame",
+        "options": [
+          "Blue flame",
+          "Yellow-orange safety flame",
+          "Green flame"
+        ],
+        "why": "The blue flame is hotter than the yellow-orange safety flame.",
+        "picture": "blue"
+      },
+      {
+        "prompt": "Which air-hole position is linked to the yellow-orange safety flame?",
+        "answer": "Closed",
+        "options": [
+          "Closed",
+          "Open",
+          "The air-hole position has no effect."
+        ],
+        "why": "A closed air hole allows less air to mix with the gas, giving the visible yellow-orange flame."
+      },
+      {
+        "prompt": "Which flame is hotter in the school Bunsen burner comparison?",
+        "answer": "Blue flame",
+        "options": [
+          "Blue flame",
+          "Yellow-orange flame",
+          "They are always the same temperature."
+        ],
+        "why": "The blue flame receives more air and generally burns hotter."
+      },
+      {
+        "prompt": "Why is the yellow-orange flame called the safety flame?",
+        "answer": "It is easier to see.",
+        "options": [
+          "It is easier to see.",
+          "It is cool enough to touch.",
+          "It uses no fuel."
+        ],
+        "why": "Its bright colour makes it easier to see. Both flames are hot."
+      }
+    ]
+  },
+  {
+    "title": "Safety Station",
+    "questions": [
+      {
+        "prompt": "Which piece of equipment is shown?",
+        "answer": "Bunsen burner",
+        "options": [
+          "Bunsen burner",
+          "Thermometer",
+          "Test-tube rack"
+        ],
+        "why": "A Bunsen burner is a laboratory gas burner.",
+        "picture": "burner"
+      },
+      {
+        "prompt": "What belongs under a Bunsen burner to protect the bench?",
+        "answer": "Heatproof mat",
+        "options": [
+          "Heatproof mat",
+          "Paper towel",
+          "Plastic ruler"
+        ],
+        "why": "A heatproof mat protects the bench from heat."
+      },
+      {
+        "prompt": "A student with long hair is about to work near a burner. What should they do?",
+        "answer": "Tie their hair back.",
+        "options": [
+          "Tie their hair back.",
+          "Lean closer to see the flame.",
+          "Hold their hair near the flame."
+        ],
+        "why": "Hair should be secured away from flames."
+      },
+      {
+        "prompt": "Which part of a Bunsen burner controls how much air enters?",
+        "answer": "Air hole and collar",
+        "options": [
+          "Air hole and collar",
+          "Base",
+          "Gas hose on its own"
+        ],
+        "why": "The collar covers or uncovers the air hole."
+      },
+      {
+        "prompt": "You notice damaged equipment on your table. What should you do?",
+        "answer": "Tell your teacher.",
+        "options": [
+          "Tell your teacher.",
+          "Use it quickly.",
+          "Hide it under the bench."
+        ],
+        "why": "Tell your teacher so they can check and replace it."
+      }
+    ]
+  },
+  {
+    "title": "Particle Park",
+    "questions": [
+      {
+        "prompt": "What is matter?",
+        "answer": "Anything that has mass and takes up space",
+        "options": [
+          "Anything that has mass and takes up space",
+          "Only things you can see",
+          "Only solids and liquids"
+        ],
+        "why": "Air also has mass and takes up space, so it is matter."
+      },
+      {
+        "prompt": "Which state is shown by these closely packed particles in a fixed pattern?",
+        "answer": "Solid",
+        "options": [
+          "Solid",
+          "Liquid",
+          "Gas"
+        ],
+        "why": "Solid particles are close together and vibrate in fixed positions.",
+        "picture": "solid"
+      },
+      {
+        "prompt": "Which state is shown by these close particles in an irregular arrangement?",
+        "answer": "Liquid",
+        "options": [
+          "Liquid",
+          "Solid",
+          "Gas"
+        ],
+        "why": "Liquid particles are close together and can move past each other.",
+        "picture": "liquid"
+      },
+      {
+        "prompt": "Which state is shown by these widely spaced particles?",
+        "answer": "Gas",
+        "options": [
+          "Gas",
+          "Liquid",
+          "Solid"
+        ],
+        "why": "Gas particles are far apart and move freely.",
+        "picture": "gas"
+      },
+      {
+        "prompt": "Which state keeps its own shape and volume?",
+        "answer": "Solid",
+        "options": [
+          "Solid",
+          "Liquid",
+          "Gas"
+        ],
+        "why": "A solid keeps its shape and takes up a fixed volume."
+      }
+    ]
+  },
+  {
+    "title": "State Switch",
+    "questions": [
+      {
+        "prompt": "Which statement describes a liquid?",
+        "answer": "It keeps its volume and takes the shape of its container.",
+        "options": [
+          "It keeps its volume and takes the shape of its container.",
+          "It keeps its own shape.",
+          "It spreads out to fill all available space."
+        ],
+        "why": "A liquid can flow, so its shape changes to fit the part of the container it occupies."
+      },
+      {
+        "prompt": "What happens to a gas placed in a larger closed container?",
+        "answer": "It spreads out to fill the available space.",
+        "options": [
+          "It spreads out to fill the available space.",
+          "It keeps the shape it had before.",
+          "It always turns into a liquid."
+        ],
+        "why": "Gas particles are free to move throughout the container."
+      },
+      {
+        "prompt": "What is the name for a solid changing to a liquid?",
+        "answer": "Melting",
+        "options": [
+          "Melting",
+          "Freezing",
+          "Condensation"
+        ],
+        "why": "When ice becomes liquid water, it is melting."
+      },
+      {
+        "prompt": "What is the name for a liquid changing to a solid?",
+        "answer": "Freezing",
+        "options": [
+          "Freezing",
+          "Boiling",
+          "Condensation"
+        ],
+        "why": "When liquid water becomes ice, it is freezing."
+      },
+      {
+        "prompt": "What is the name for a gas changing to a liquid?",
+        "answer": "Condensation",
+        "options": [
+          "Condensation",
+          "Evaporation",
+          "Melting"
+        ],
+        "why": "Water vapour condenses to form liquid droplets."
+      }
+    ]
+  },
+  {
+    "title": "Weather Window",
+    "questions": [
+      {
+        "prompt": "A puddle slowly disappears on a warm day. Which change happened?",
+        "answer": "Evaporation",
+        "options": [
+          "Evaporation",
+          "Freezing",
+          "Melting"
+        ],
+        "why": "Liquid water at the surface changed into water vapour."
+      },
+      {
+        "prompt": "Where does evaporation happen in a liquid?",
+        "answer": "At the surface",
+        "options": [
+          "At the surface",
+          "Only at the bottom",
+          "Only in bubbles in the middle"
+        ],
+        "why": "During evaporation, particles leave from the surface."
+      },
+      {
+        "prompt": "Where do bubbles of water vapour form when water boils?",
+        "answer": "Throughout the liquid",
+        "options": [
+          "Throughout the liquid",
+          "Only above the liquid",
+          "Only outside the container"
+        ],
+        "why": "Boiling happens throughout the liquid."
+      },
+      {
+        "prompt": "Water droplets appear outside a cold cup. Where did most of that water come from?",
+        "answer": "Water vapour in the air",
+        "options": [
+          "Water vapour in the air",
+          "Liquid leaking through the cup wall",
+          "Ice travelling through the cup wall"
+        ],
+        "why": "Water vapour in the nearby air cooled and condensed."
+      },
+      {
+        "prompt": "When ice melts, what happens to the particles?",
+        "answer": "They can move past one another.",
+        "options": [
+          "They can move past one another.",
+          "They stop moving.",
+          "They become air particles."
+        ],
+        "why": "The particles are still water particles. They move more freely in the liquid."
+      }
+    ]
+  },
+  {
+    "title": "Property Parade",
+    "questions": [
+      {
+        "prompt": "Which is a physical property?",
+        "answer": "Colour",
+        "options": [
+          "Colour",
+          "Whether it burns in oxygen",
+          "Whether it reacts with an acid"
+        ],
+        "why": "Colour can be observed without forming a new substance."
+      },
+      {
+        "prompt": "A cube is cut into two pieces. Which property may change for each piece?",
+        "answer": "Shape",
+        "options": [
+          "Shape",
+          "The colour of the material",
+          "The density of the same material"
+        ],
+        "why": "Cutting can change the shape of a piece without making a new substance."
+      },
+      {
+        "prompt": "Which material is usually attracted to a classroom magnet?",
+        "answer": "Iron",
+        "options": [
+          "Iron",
+          "Plastic",
+          "Glass"
+        ],
+        "why": "Iron is magnetic. Plastic and glass are not normally attracted to a classroom magnet."
+      },
+      {
+        "prompt": "Two blocks have the same volume. Block A has greater mass. Which is denser?",
+        "answer": "Block A",
+        "options": [
+          "Block A",
+          "Block B",
+          "They have the same density."
+        ],
+        "why": "For equal volumes, more mass means greater density."
+      },
+      {
+        "prompt": "A block has a mass of 20 g and a volume of 10 cm³. What is its density?",
+        "answer": "2 g/cm³",
+        "options": [
+          "2 g/cm³",
+          "10 g/cm³",
+          "200 g/cm³"
+        ],
+        "why": "Density = mass ÷ volume = 20 ÷ 10 = 2 g/cm³."
+      }
+    ]
+  },
+  {
+    "title": "Magnet Meadow",
+    "questions": [
+      {
+        "prompt": "Which method best separates iron filings from dry sand?",
+        "answer": "Use a magnet.",
+        "options": [
+          "Use a magnet.",
+          "Use filter paper.",
+          "Boil the mixture."
+        ],
+        "why": "A magnet attracts iron filings and leaves the sand behind."
+      },
+      {
+        "prompt": "What property makes magnetic separation possible for iron and sand?",
+        "answer": "Only the iron is attracted to the magnet.",
+        "options": [
+          "Only the iron is attracted to the magnet.",
+          "Both materials dissolve in water.",
+          "The sand boils first."
+        ],
+        "why": "The materials respond differently to a magnet."
+      },
+      {
+        "prompt": "Which mixture can be separated using a magnet?",
+        "answer": "Steel paper clips and plastic beads",
+        "options": [
+          "Steel paper clips and plastic beads",
+          "Glass beads and sand",
+          "Salt and water"
+        ],
+        "why": "Ordinary steel paper clips contain iron and are attracted to a magnet."
+      },
+      {
+        "prompt": "Which observation shows a difference in magnetism?",
+        "answer": "One object is pulled towards a magnet and the other is not.",
+        "options": [
+          "One object is pulled towards a magnet and the other is not.",
+          "One object is blue and the other is red.",
+          "One object looks bigger than the other."
+        ],
+        "why": "Magnetism describes how a material responds to a magnet."
+      },
+      {
+        "prompt": "Which pair both describe physical properties?",
+        "answer": "Colour and shape",
+        "options": [
+          "Colour and shape",
+          "Burning and rusting",
+          "Rusting and reacting with acid"
+        ],
+        "why": "You can observe colour and shape without forming a new substance."
+      }
+    ]
+  },
+  {
+    "title": "Funnelfall",
+    "questions": [
+      {
+        "prompt": "Which method separates insoluble sand from water?",
+        "answer": "Filtration",
+        "options": [
+          "Filtration",
+          "Magnetic separation",
+          "Freezing"
+        ],
+        "why": "Filter paper traps sand particles while water passes through."
+      },
+      {
+        "prompt": "Which item in the funnel traps the mud?",
+        "answer": "Filter paper",
+        "options": [
+          "Filter paper",
+          "Thermometer",
+          "Balance"
+        ],
+        "why": "Filter paper has tiny openings that let water pass through and trap many solid particles.",
+        "picture": "filter"
+      },
+      {
+        "prompt": "What is the solid left on filter paper called?",
+        "answer": "Residue",
+        "options": [
+          "Residue",
+          "Filtrate",
+          "Vapour"
+        ],
+        "why": "The solid that stays behind is the residue."
+      },
+      {
+        "prompt": "What is the liquid that passes through filter paper called?",
+        "answer": "Filtrate",
+        "options": [
+          "Filtrate",
+          "Residue",
+          "Ice"
+        ],
+        "why": "The liquid collected after filtration is the filtrate."
+      },
+      {
+        "prompt": "Why does ordinary filter paper not remove dissolved salt from water?",
+        "answer": "Dissolved salt passes through with the water.",
+        "options": [
+          "Dissolved salt passes through with the water.",
+          "Salt changes into sand.",
+          "Salt stays on every filter."
+        ],
+        "why": "Dissolved salt travels with the water through ordinary filter paper."
+      }
+    ]
+  },
+  {
+    "title": "Condenser Cove",
+    "questions": [
+      {
+        "prompt": "Which method can collect water from a salt solution?",
+        "answer": "Simple distillation",
+        "options": [
+          "Simple distillation",
+          "Filtration",
+          "Magnetic separation"
+        ],
+        "why": "Water becomes vapour and is collected again after it condenses."
+      },
+      {
+        "prompt": "When heated in a simple distillation of salt water, what enters the condenser?",
+        "answer": "Water vapour",
+        "options": [
+          "Water vapour",
+          "Solid salt",
+          "Sand"
+        ],
+        "why": "Water vaporises and moves to the cooler condenser."
+      },
+      {
+        "prompt": "What happens to water vapour in a condenser?",
+        "answer": "It cools and becomes liquid.",
+        "options": [
+          "It cools and becomes liquid.",
+          "It warms and becomes solid.",
+          "It becomes dissolved salt."
+        ],
+        "why": "Condensation changes water vapour into liquid water."
+      },
+      {
+        "prompt": "What stays behind in the heated flask when the water is distilled away from salt water?",
+        "answer": "Salt",
+        "options": [
+          "Salt",
+          "The collected water",
+          "Oxygen"
+        ],
+        "why": "Salt stays in the original flask while water travels as vapour."
+      },
+      {
+        "prompt": "Which two changes of state happen to water during distillation?",
+        "answer": "Liquid to gas, then gas to liquid",
+        "options": [
+          "Liquid to gas, then gas to liquid",
+          "Solid to liquid, then liquid to solid",
+          "Gas to solid, then solid to gas"
+        ],
+        "why": "Water vaporises first. The vapour then condenses."
+      }
+    ]
+  },
+  {
+    "title": "Mixture Rescue",
+    "questions": [
+      {
+        "prompt": "A mixture has sand and dissolved salt in water. What should you do first to remove the sand?",
+        "answer": "Filter the mixture.",
+        "options": [
+          "Filter the mixture.",
+          "Use a magnet.",
+          "Freeze the mixture."
+        ],
+        "why": "Filtration traps insoluble sand. The salt solution passes through."
+      },
+      {
+        "prompt": "After filtering out sand, how could you collect water from the remaining salt solution?",
+        "answer": "Distil the salt solution.",
+        "options": [
+          "Distil the salt solution.",
+          "Use a magnet.",
+          "Filter the solution again with ordinary filter paper."
+        ],
+        "why": "Distillation collects water after it vaporises and condenses."
+      },
+      {
+        "prompt": "What can you collect on filter paper when filtering muddy water?",
+        "answer": "Insoluble mud particles large enough to be trapped",
+        "options": [
+          "Insoluble mud particles large enough to be trapped",
+          "All dissolved salts in the water",
+          "Water vapour"
+        ],
+        "why": "Filtration traps suspended particles large enough to be caught by the filter."
+      },
+      {
+        "prompt": "A droplet forms when steam touches a cool surface. Which part of distillation is similar?",
+        "answer": "Condensation in the condenser",
+        "options": [
+          "Condensation in the condenser",
+          "Salt staying behind",
+          "Sand being trapped by filter paper"
+        ],
+        "why": "Cooling water vapour makes liquid droplets, just as in a condenser."
+      },
+      {
+        "prompt": "Which choice correctly matches a mixture to a way of separating it?",
+        "answer": "Sand and water → filtration",
+        "options": [
+          "Sand and water → filtration",
+          "Dissolved salt and water → magnet",
+          "Iron filings and dry sand → ordinary filter paper"
+        ],
+        "why": "Sand is insoluble in water and can be trapped by filter paper."
+      }
+    ]
+  }
+]
