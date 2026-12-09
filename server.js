@@ -70,7 +70,7 @@ const server=http.createServer(async(req,res)=>{
   const url=new URL(req.url,'http://localhost');
   if(req.method==='GET'&&files[url.pathname]){
    const [filename,type]=files[url.pathname];
-   res.writeHead(200,{'Content-Type':type});return res.end(fs.readFileSync(path.join(__dirname,'public',filename)));
+   res.writeHead(200,{'Content-Type':type});return res.end(fs.readFileSync(path.join(__dirname,filename)));
   }
   if(req.method==='GET'&&url.pathname==='/routes')return send(res,200,routes.map(r=>r.title));
   if(req.method==='GET'&&url.pathname==='/stream'){
